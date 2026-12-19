@@ -15,15 +15,6 @@ This project helps job applicants prepare for interviews by providing:
 - Secure backend API and protected frontend routes
 - User profile access, report history, and PDF generation
 
-## Deployed App
-
-- Live link: https://interview-preparation-zgty.onrender.com
-
-## Render Deployment
-
-This repo is configured to deploy as two services on Render:
-1. **Backend**: `Backend/` as a Node web service
-2. **Frontend**: `Frontend/` as a static site
 
 ### Backend service settings
 - Root Directory: `Backend`
@@ -57,11 +48,6 @@ This is required because the frontend and backend will run on different Render d
 
 ### Render manifest
 A `render.yaml` file is included at the repository root to define both services.
-
-### Deployment order
-1. Deploy the backend service first.
-2. Set `VITE_API_BASE_URL` in the frontend service to the backend URL.
-3. Deploy the frontend service.
 
 ## Local development
 
