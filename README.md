@@ -1,6 +1,6 @@
 # InterView Helper
 
-**Author:** KANISHKA RANI
+**Author:** PIYUSH GARG
 
 This repository contains a full-stack interview preparation app with:
 - `Backend/`: Node.js + Express API
